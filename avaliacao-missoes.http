@@ -1,0 +1,23 @@
+### Avaliar missão planejada
+GET http://localhost:8080/avaliacoes/missoes/1
+Accept: application/json
+
+
+### Avaliar missão em andamento
+GET http://localhost:8080/avaliacoes/missoes/2
+Accept: application/json
+
+
+### Avaliar missão concluída
+GET http://localhost:8080/avaliacoes/missoes/3
+Accept: application/json
+
+
+### Testar ID inválido
+GET http://localhost:8080/avaliacoes/missoes/0
+Accept: application/json
+
+
+### Testar missão inexistente
+GET http://localhost:8080/avaliacoes/missoes/99
+Accept: application/json
